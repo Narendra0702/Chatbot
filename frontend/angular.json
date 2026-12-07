@@ -21,7 +21,8 @@
             "tsConfig": "tsconfig.app.json",
             "styles": [
               "src/styles.css",
-              "src/attachment.css"
+              "src/attachment.css",
+              "src/attachment-redesign.css"
             ]
           },
           "configurations": {
