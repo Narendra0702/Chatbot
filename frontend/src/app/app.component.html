@@ -1,0 +1,43 @@
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><strong>DataPilot</strong><small>EXCEL INTELLIGENCE</small></div></div>
+    <div class="nav-label">WORKSPACE</div><div class="nav-item active"><span>▣</span> Data assistant</div>
+    <div class="dataset-card"><div class="dataset-heading"><span class="dot" [class.ready]="status().loaded"></span><span>{{status().loaded ? 'Dataset ready' : 'No dataset'}}</span></div><div class="dataset-file">{{status().filename || 'Add a file from the chat box'}}</div><div class="dataset-stats" *ngIf="status().loaded"><div><b>{{status().recordCount | number}}</b><small>records</small></div><div><b>{{status().worksheetCount}}</b><small>sheets</small></div></div></div>
+    <div class="sidebar-foot"><span>🔒</span> Your workbook stays in server memory</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">WORKSPACE / ASSISTANT</div><h1>Excel data assistant</h1></div><button class="clear-button" (click)="clearChat()">⌫ <span>Clear chat</span></button></header>
+    <section class="chat-area"><div class="chat-intro"><div class="sparkle">✦</div><h2>Ask your data anything.</h2><p>Search records, explore fields, and find answers grounded in your workbook.</p><div class="suggestions"><button *ngFor="let s of suggestions" (click)="ask(s)">{{s}} <span>↗</span></button></div></div>
+      <div class="messages"><article class="message" *ngFor="let m of messages(); trackBy:track" [class.user-message]="m.role==='user'"><div class="avatar" [class.user-avatar]="m.role==='user'">{{m.role==='user'?'You':'✦'}}</div><div class="message-body"><div class="sender">{{m.role==='user'?'You':'DataPilot'}} <span *ngIf="m.total!==undefined" class="result-count">{{m.total | number}} {{m.total===1?'match':'matches'}}</span></div><div class="bubble">{{m.content}}</div><div class="record-grid" *ngIf="m.records?.length"><div class="record-card" *ngFor="let record of m.records"><div class="record-title">Record {{record['_source']?.row || ''}} <span>{{record['_source']?.worksheet}}</span></div><dl><ng-container *ngFor="let key of keys(record)"><dt>{{key}}</dt><dd>{{record[key] === '' ? '—' : record[key]}}</dd></ng-container></dl><div class="source">Source: {{record['_source']?.worksheet}}, row {{record['_source']?.row}}</div></div></div></div></article><div class="typing" *ngIf="busy()"><span></span><span></span><span></span><small>Searching workbook…</small></div></div>
+      <div class="error-banner" *ngIf="error()">{{error()}}</div>
+    </section>
+    <form class="composer" (ngSubmit)="ask()">
+      <div class="dataset-chip" *ngIf="status().loaded">
+        <span class="chip-icon">▣</span>
+        <span class="chip-name">{{status().filename}}</span>
+        <span class="chip-meta">{{status().recordCount | number}} records</span>
+        <button type="button" (click)="removeDataset()" aria-label="Remove dataset">×</button>
+      </div>
+      <div class="composer-inner">
+        <div class="add-file-wrap">
+          <button type="button" class="add-file-button" (click)="toggleAttachMenu($event)" [disabled]="uploading()" [attr.aria-expanded]="attachMenu()" aria-label="Add data file">＋</button>
+          <div class="attach-menu" *ngIf="attachMenu()" role="menu" aria-label="Add data">
+            <div class="attach-menu-header">
+              <span>Add data</span>
+            </div>
+            <label class="attach-option" [class.disabled]="uploading()" role="menuitem">
+              <span class="attach-icon upload-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 2.5h8l4 4V21.5H6z"/><path d="M14 2.5v5h5M9 12h6M9 16h6M9 20h3"/></svg>
+              </span>
+              <span class="attach-text"><strong>Upload Excel or CSV</strong><small>Supports .xlsx, .xls, .csv</small></span>
+              <input type="file" accept=".xlsx,.xls,.csv,text/csv" (change)="onFile($event)" [disabled]="uploading()">
+            </label>
+          </div>
+        </div>
+        <textarea name="question" [(ngModel)]="question" placeholder="Ask a question about your Excel data…" rows="1" (keydown.enter)="$event.preventDefault();ask()" [disabled]="busy()"></textarea>
+        <button type="submit" class="send-button" [disabled]="busy()||!question.trim()" aria-label="Send message">➤</button>
+      </div>
+      <div class="composer-foot">Answers are based only on your uploaded data · Excel .xlsx, .xls and CSV</div>
+    </form>
+  </main>
+</div>

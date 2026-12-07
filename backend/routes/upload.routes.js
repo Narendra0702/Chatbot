@@ -1,0 +1,10 @@
+import multer from 'multer';
+import { Router } from 'express';
+import { config } from '../config/llm.config.js';
+import { uploadWorkbook, uploadLink, store } from '../controllers/upload.controller.js';
+const router = Router();
+const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: config.maxUploadBytes, files: 1 } });
+router.post('/upload', upload.single('file'), uploadWorkbook);
+router.post('/upload-link', uploadLink);
+router.delete('/dataset', (_req, res) => { store.clear(); res.json(store.status()); });
+export default router;
