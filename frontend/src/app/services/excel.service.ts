@@ -4,7 +4,7 @@ import { Observable } from 'rxjs';
 import { DatasetStatus } from '../models/chat.models';
 @Injectable({providedIn:'root'})
 export class ExcelService {
-  private readonly apiUrl = 'http://localhost:3000/api';
+  private readonly apiUrl = '/api';
   constructor(private http: HttpClient) {}
   status(): Observable<DatasetStatus> { return this.http.get<DatasetStatus>(`${this.apiUrl}/status`); }
   upload(file: File): Observable<DatasetStatus> { const body = new FormData(); body.append('file',file); return this.http.post<DatasetStatus>(`${this.apiUrl}/upload`,body); }

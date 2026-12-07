@@ -293,20 +293,41 @@ npm test --prefix backend
 npm run sample --prefix backend
 ```
 
-## Security and Deployment Notes
+## Deploy to Render
 
-This project is designed for local or trusted use. It does not include authentication or persistent database storage.
+The included `render.yaml` deploys the Angular frontend and Express API together as one web service.
 
-Before deploying publicly:
+1. Revoke and replace any API keys that were ever committed or shared, then create new Gemini and/or Groq keys.
+2. Push the latest source to GitHub. Do not commit `backend/.env`; `.gitignore` already excludes it.
+3. In Render, choose **New > Blueprint** and select this repository.
+4. Render creates `excel-ai-chatbot`. Open **Environment** and set `GEMINI_API_KEY` and/or `GROQ_API_KEY`. Leave unused provider keys empty.
+5. Deploy and use the generated `https://...onrender.com` URL.
 
-- Add authentication and authorization
-- Configure HTTPS
-- Restrict CORS origins
-- Add persistent storage if datasets must survive restarts
-- Add server-side upload scanning
-- Review upload limits
-- Restrict external network access if data is confidential
-- Never place secret API keys in frontend code
+Render runs:
+
+```bash
+npm install
+npm run install:all
+npm run build
+npm start
+```
+
+The service health check is `GET /api/status`.
+
+For a custom domain, add it in Render and set `CORS_ORIGIN=https://your-domain.example`. The app uses same-origin `/api` requests, so CORS is usually unnecessary for a single Render service.
+
+The free plan may sleep when idle and can replace the process instance, so uploaded datasets are not guaranteed to survive inactivity or restarts. This application uses memory-only dataset storage.
+
+## Production Limitations
+
+This project is suitable as a deployment-ready prototype, not as a complete multi-user SaaS application:
+
+- There is no authentication or authorization.
+- Uploaded datasets are memory-only and disappear on restart or when Render creates a new instance.
+- The free plan is not a reliable persistent or horizontally scalable data store.
+- Add database/object storage and dataset isolation before uploading confidential or shared business data.
+- Add upload malware scanning, authentication, rate limiting, and access controls before exposing it publicly.
+- Keep API keys only in Render environment variables and never in Angular source code.
 
 ## License
 
