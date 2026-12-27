@@ -3,3 +3,5 @@ dist/
 .angular/
 .env
 uploads/
+.data/
+.DS_Store

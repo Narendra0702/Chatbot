@@ -1,0 +1,2001 @@
+Engine Number,Class,Fault Code,Defect,Station,Zone,Depot
+12569,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12232,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12230,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12476,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12492,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12497,WDG-4,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12494,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12388,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12307,WAG-9,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12337,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12394,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12238,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12331,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12449,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12258,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12568,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12463,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12506,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12392,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12422,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12506,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12480,WAP-7,F101,Emergency brake application,Chennai Central,SR,ED
+12401,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12228,WAP-7,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12591,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12483,WAG-12,F606,Communication failure with MVB,Chennai Central,SR,ED
+12582,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12593,WDG-4,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12573,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12232,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12467,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12574,WDM-3A,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12353,WDG-4,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12299,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12442,WDM-3A,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12484,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12538,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12494,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12566,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12362,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12219,WAG-12,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12559,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12375,WAG-12,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12313,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12333,WAG-12,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12229,WAG-9,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12381,WAG-12,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12546,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12509,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12338,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12436,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12389,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12499,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12572,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12345,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12334,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12389,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12530,WAP-5,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12551,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12254,WAP-5,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12457,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12264,WAP-7,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12207,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12575,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12263,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12555,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12449,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12512,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12555,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12508,WDM-3A,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12267,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12471,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12273,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12338,WAP-5,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12579,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12255,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12403,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12477,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12497,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12484,WDM-3A,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12333,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12398,WAP-5,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12574,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12388,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12226,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12242,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12501,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12300,WAP-7,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12539,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12570,WAP-7,F808,Low oil pressure,Howrah Jn,ER,HWH
+12593,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12460,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12589,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12204,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12526,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12325,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12220,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12573,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12378,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12599,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12597,WAG-12,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12330,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12434,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12418,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12462,WAP-7,F202,Pantograph fault,Howrah Jn,ER,HWH
+12597,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12253,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12561,WAG-12,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12375,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12435,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12223,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12594,WAP-7,F202,Pantograph fault,Chennai Central,SR,ED
+12311,WDG-4,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12355,WAG-9,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12422,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12453,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12532,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12555,WAG-12,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12507,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12571,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12473,WDG-4,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12501,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12237,WAG-12,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12484,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12589,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12491,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12560,WAP-5,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12230,WAP-5,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12589,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12341,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12483,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12523,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12531,WAG-12,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12520,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12585,WAG-12,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12303,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12593,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12428,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12496,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12303,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12541,WAG-9,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12229,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12527,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12292,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12230,WAP-5,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12434,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12498,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12273,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12308,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12491,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12332,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12309,WAG-12,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12241,WAG-9,F303,Traction motor overheating,Chennai Central,SR,ED
+12499,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12205,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12503,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12547,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12338,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12538,WDM-3A,F202,Pantograph fault,Chennai Central,SR,ED
+12322,WDM-3A,F606,Communication failure with MVB,Chennai Central,SR,ED
+12446,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12322,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12479,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12454,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12268,WDM-3A,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12211,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12233,WDG-4,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12324,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12465,WAG-12,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12531,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12557,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12499,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12333,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12498,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12489,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12471,WAG-12,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12393,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12216,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12379,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12431,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12409,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12237,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12449,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12227,WDG-4,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12231,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12357,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12382,WDM-3A,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12551,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12284,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12372,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12219,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12254,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12358,WDM-3A,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12287,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12377,WDG-4,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12244,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12548,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12418,WDM-3A,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12320,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12490,WDM-3A,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12225,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12316,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12227,WDG-4,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12464,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12247,WAG-9,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12489,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12529,WAG-9,F808,Low oil pressure,Chennai Central,SR,ED
+12386,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12490,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12483,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12271,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12547,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12399,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12548,WAP-5,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12295,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12455,WDG-4,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12491,WDG-4,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12337,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12519,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12565,WAG-9,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12285,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12491,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12336,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12565,WAG-9,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12552,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12255,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12448,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12526,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12447,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12281,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12314,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12313,WAG-9,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12434,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12431,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12405,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12261,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12223,WAG-9,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12580,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12462,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12507,WAG-12,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12228,WAP-7,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12523,WAG-9,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12326,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12485,WDG-4,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12420,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12457,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12226,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12541,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12228,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12342,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12584,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12471,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12357,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12438,WAP-7,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12503,WDG-4,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12202,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12596,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12426,WAP-7,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12298,WDM-3A,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12218,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12351,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12475,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12477,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12525,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12314,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12464,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12238,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12544,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12381,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12216,WAP-7,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12522,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12464,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12399,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12219,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12458,WAP-5,F101,Emergency brake application,Howrah Jn,ER,HWH
+12293,WDG-4,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12240,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12471,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12524,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12569,WDG-4,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12353,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12533,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12578,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12312,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12411,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12566,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12331,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12403,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12382,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12475,WAG-9,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12260,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12499,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12353,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12461,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12406,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12510,WAP-7,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12363,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12450,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12465,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12468,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12238,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12216,WAP-7,F808,Low oil pressure,Howrah Jn,ER,HWH
+12390,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12449,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12224,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12480,WAP-7,F202,Pantograph fault,Chennai Central,SR,ED
+12455,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12316,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12474,WAP-7,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12509,WDG-4,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12264,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12201,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12370,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12502,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12323,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12289,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12450,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12285,WAG-12,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12471,WAG-12,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12575,WDG-4,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12355,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12366,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12541,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12492,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12283,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12296,WAP-5,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12402,WAP-7,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12450,WAP-7,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12395,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12314,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12571,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12532,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12323,WDG-4,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12532,WDM-3A,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12537,WAG-12,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12445,WAG-9,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12562,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12512,WAP-5,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12329,WDG-4,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12394,WDM-3A,F808,Low oil pressure,Howrah Jn,ER,HWH
+12481,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12413,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12366,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12504,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12501,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12584,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12383,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12218,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12508,WDM-3A,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12252,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12339,WAG-12,F202,Pantograph fault,Howrah Jn,ER,HWH
+12433,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12200,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12513,WAG-12,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12395,WDG-4,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12391,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12242,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12542,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12495,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12319,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12550,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12256,WDM-3A,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12539,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12202,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12458,WAP-5,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12227,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12552,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12350,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12566,WAP-5,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12411,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12479,WDG-4,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12439,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12258,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12480,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12271,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12512,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12368,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12520,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12411,WAG-12,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12536,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12556,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12363,WAG-12,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12256,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12327,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12599,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12587,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12534,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12379,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12514,WDM-3A,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12333,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12550,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12509,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12216,WAP-7,F202,Pantograph fault,Chennai Central,SR,ED
+12507,WAG-12,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12517,WAG-9,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12587,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12543,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12540,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12270,WAP-7,F808,Low oil pressure,Howrah Jn,ER,HWH
+12512,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12329,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12479,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12397,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12400,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12273,WAG-12,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12496,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12326,WAP-5,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12429,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12278,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12366,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12554,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12523,WAG-9,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12448,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12434,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12352,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12233,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12321,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12300,WAP-7,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12454,WDM-3A,F505,Wheel slip detected,Chennai Central,SR,ED
+12374,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12227,WDG-4,F505,Wheel slip detected,Chennai Central,SR,ED
+12508,WDM-3A,F505,Wheel slip detected,Chennai Central,SR,ED
+12461,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12256,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12204,WAP-7,F808,Low oil pressure,Chennai Central,SR,ED
+12438,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12590,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12414,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12244,WDM-3A,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12294,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12562,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12493,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12221,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12369,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12245,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12455,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12269,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12435,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12554,WAP-5,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12465,WAG-12,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12229,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12228,WAP-7,F303,Traction motor overheating,Chennai Central,SR,ED
+12462,WAP-7,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12254,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12253,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12452,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12530,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12412,WDM-3A,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12294,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12207,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12205,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12432,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12491,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12301,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12350,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12423,WAG-12,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12291,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12542,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12471,WAG-12,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12482,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12235,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12576,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12576,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12484,WDM-3A,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12515,WDG-4,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12542,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12467,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12380,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12554,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12266,WAP-5,F101,Emergency brake application,Howrah Jn,ER,HWH
+12300,WAP-7,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12249,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12514,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12210,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12586,WDM-3A,F606,Communication failure with MVB,Chennai Central,SR,ED
+12374,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12405,WAG-12,F303,Traction motor overheating,Chennai Central,SR,ED
+12478,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12369,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12217,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12460,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12235,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12471,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12339,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12350,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12559,WAG-9,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12397,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12232,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12352,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12382,WDM-3A,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12599,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12580,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12436,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12321,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12258,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12243,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12301,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12559,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12229,WAG-9,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12384,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12383,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12393,WAG-12,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12348,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12348,WAP-7,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12256,WDM-3A,F606,Communication failure with MVB,Chennai Central,SR,ED
+12557,WDG-4,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12495,WAG-12,F202,Pantograph fault,Howrah Jn,ER,HWH
+12290,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12428,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12331,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12253,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12395,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12599,WDG-4,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12361,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12248,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12502,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12531,WAG-12,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12402,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12570,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12284,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12569,WDG-4,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12508,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12429,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12321,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12581,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12367,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12222,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12267,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12289,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12578,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12497,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12384,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12250,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12527,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12585,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12496,WDM-3A,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12307,WAG-9,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12221,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12595,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12298,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12350,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12228,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12401,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12448,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12326,WAP-5,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12211,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12569,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12560,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12411,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12422,WAP-5,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12452,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12503,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12481,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12579,WAG-12,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12513,WAG-12,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12289,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12341,WDG-4,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12417,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12376,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12233,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12483,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12484,WDM-3A,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12261,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12495,WAG-12,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12534,WAP-7,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12497,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12291,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12227,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12448,WDM-3A,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12376,WDM-3A,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12544,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12271,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12590,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12556,WDM-3A,F202,Pantograph fault,Chennai Central,SR,ED
+12258,WAP-7,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12258,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12511,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12364,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12210,WAP-7,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12387,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12280,WDM-3A,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12548,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12240,WAP-7,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12560,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12214,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12410,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12473,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12236,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12422,WAP-5,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12353,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12282,WAP-7,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12526,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12436,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12241,WAG-9,F606,Communication failure with MVB,Chennai Central,SR,ED
+12412,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12230,WAP-5,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12335,WDG-4,F505,Wheel slip detected,Chennai Central,SR,ED
+12343,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12253,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12276,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12578,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12233,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12252,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12254,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12524,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12422,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12598,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12276,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12564,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12233,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12461,WDG-4,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12446,WAP-5,F101,Emergency brake application,Howrah Jn,ER,HWH
+12467,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12512,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12328,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12347,WDG-4,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12536,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12241,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12296,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12256,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12503,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12444,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12532,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12499,WAG-9,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12482,WAP-5,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12300,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12376,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12385,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12474,WAP-7,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12579,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12288,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12459,WAG-12,F202,Pantograph fault,Howrah Jn,ER,HWH
+12400,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12464,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12265,WAG-9,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12507,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12490,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12401,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12564,WAP-7,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12413,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12257,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12221,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12596,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12232,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12499,WAG-9,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12269,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12270,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12476,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12428,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12452,WAP-5,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12531,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12374,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12298,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12296,WAP-5,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12405,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12518,WAP-5,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12478,WDM-3A,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12404,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12551,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12329,WDG-4,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12512,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12490,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12222,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12366,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12248,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12587,WDG-4,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12499,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12318,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12247,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12422,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12579,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12379,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12542,WAP-5,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12441,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12497,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12392,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12253,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12480,WAP-7,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12512,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12422,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12422,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12265,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12432,WAP-7,F505,Wheel slip detected,Chennai Central,SR,ED
+12352,WDM-3A,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12553,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12215,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12475,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12374,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12488,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12418,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12236,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12206,WAP-5,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12450,WAP-7,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12565,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12559,WAG-9,F606,Communication failure with MVB,Chennai Central,SR,ED
+12532,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12376,WDM-3A,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12480,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12430,WDM-3A,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12438,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12349,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12303,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12583,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12506,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12376,WDM-3A,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12447,WAG-12,F606,Communication failure with MVB,Chennai Central,SR,ED
+12474,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12205,WAG-9,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12228,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12530,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12311,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12257,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12457,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12571,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12448,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12583,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12339,WAG-12,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12508,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12200,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12317,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12424,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12216,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12331,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12298,WDM-3A,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12482,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12414,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12552,WAP-7,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12414,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12359,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12321,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12339,WAG-12,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12264,WAP-7,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12525,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12353,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12477,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12443,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12562,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12555,WAG-12,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12419,WDG-4,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12419,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12273,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12350,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12421,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12358,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12207,WAG-12,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12440,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12384,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12275,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12210,WAP-7,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12552,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12213,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12399,WAG-12,F303,Traction motor overheating,Chennai Central,SR,ED
+12509,WDG-4,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12536,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12531,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12448,WDM-3A,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12421,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12577,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12499,WAG-9,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12342,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12295,WAG-9,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12545,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12551,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12529,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12376,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12529,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12503,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12536,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12307,WAG-9,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12391,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12430,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12280,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12381,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12473,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12213,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12241,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12437,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12343,WAG-9,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12542,WAP-5,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12539,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12389,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12333,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12588,WAP-7,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12572,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12571,WAG-9,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12273,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12415,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12508,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12536,WAP-5,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12396,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12410,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12212,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12472,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12596,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12336,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12509,WDG-4,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12319,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12499,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12530,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12498,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12406,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12317,WDG-4,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12267,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12532,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12452,WAP-5,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12499,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12598,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12224,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12561,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12511,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12576,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12242,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12263,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12554,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12462,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12287,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12231,WAG-12,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12276,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12356,WAP-5,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12477,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12373,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12383,WDG-4,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12232,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12548,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12357,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12417,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12232,WDM-3A,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12233,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12509,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12251,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12501,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12471,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12234,WAP-7,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12457,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12568,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12551,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12462,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12331,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12559,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12238,WDM-3A,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12460,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12560,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12388,WDM-3A,F101,Emergency brake application,Chennai Central,SR,ED
+12227,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12250,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12379,WAG-9,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12350,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12595,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12563,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12329,WDG-4,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12473,WDG-4,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12515,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12397,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12326,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12455,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12510,WAP-7,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12306,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12235,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12409,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12261,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12516,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12252,WAP-7,F505,Wheel slip detected,Chennai Central,SR,ED
+12359,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12234,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12499,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12348,WAP-7,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12349,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12298,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12538,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12444,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12501,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12206,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12202,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12422,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12521,WDG-4,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12444,WAP-7,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12418,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12438,WAP-7,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12564,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12463,WAG-9,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12258,WAP-7,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12314,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12407,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12499,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12340,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12458,WAP-5,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12219,WAG-12,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12321,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12461,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12270,WAP-7,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12347,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12581,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12373,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12491,WDG-4,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12205,WAG-9,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12322,WDM-3A,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12432,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12237,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12557,WDG-4,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12415,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12356,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12489,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12292,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12556,WDM-3A,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12584,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12313,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12545,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12244,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12426,WAP-7,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12329,WDG-4,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12219,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12380,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12546,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12272,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12422,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12563,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12466,WDM-3A,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12262,WDM-3A,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12321,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12228,WAP-7,F505,Wheel slip detected,Chennai Central,SR,ED
+12566,WAP-5,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12499,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12539,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12240,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12387,WAG-12,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12315,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12308,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12329,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12326,WAP-5,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12291,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12348,WAP-7,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12344,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12312,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12423,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12528,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12443,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12518,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12271,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12438,WAP-7,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12279,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12487,WAG-9,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12302,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12324,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12228,WAP-7,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12378,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12348,WAP-7,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12455,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12214,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12331,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12306,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12430,WDM-3A,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12531,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12302,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12247,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12475,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12409,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12402,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12387,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12266,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12382,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12576,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12328,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12277,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12429,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12228,WAP-7,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12470,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12300,WAP-7,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12276,WAP-7,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12327,WAG-12,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12202,WDM-3A,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12574,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12216,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12467,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12542,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12518,WAP-5,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12397,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12470,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12500,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12375,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12224,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12219,WAG-12,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12288,WAP-7,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12390,WAP-7,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12501,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12288,WAP-7,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12353,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12482,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12400,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12519,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12496,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12504,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12398,WAP-5,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12481,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12441,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12506,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12497,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12577,WAG-9,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12264,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12409,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12525,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12283,WAG-9,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12494,WAP-5,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12466,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12333,WAG-12,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12351,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12549,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12562,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12297,WAG-12,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12525,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12225,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12265,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12266,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12351,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12272,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12221,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12280,WDM-3A,F101,Emergency brake application,Chennai Central,SR,ED
+12231,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12528,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12430,WDM-3A,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12484,WDM-3A,F101,Emergency brake application,Chennai Central,SR,ED
+12428,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12434,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12243,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12389,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12575,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12285,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12247,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12251,WDG-4,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12316,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12546,WAP-7,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12307,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12365,WDG-4,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12354,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12352,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12256,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12257,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12540,WAP-7,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12319,WAG-9,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12475,WAG-9,F606,Communication failure with MVB,Chennai Central,SR,ED
+12578,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12351,WAG-12,F101,Emergency brake application,Chennai Central,SR,ED
+12324,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12568,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12267,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12229,WAG-9,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12239,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12518,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12209,WDG-4,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12345,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12504,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12240,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12213,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12314,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12223,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12243,WAG-12,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12319,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12585,WAG-12,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12379,WAG-9,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12381,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12370,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12488,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12499,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12345,WAG-12,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12455,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12244,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12357,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12510,WAP-7,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12418,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12215,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12425,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12363,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12413,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12583,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12210,WAP-7,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12574,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12365,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12308,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12206,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12283,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12495,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12530,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12370,WDM-3A,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12312,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12293,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12400,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12499,WAG-9,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12342,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12359,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12420,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12277,WAG-9,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12244,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12330,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12595,WAG-9,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12474,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12530,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12253,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12363,WAG-12,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12245,WDG-4,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12244,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12522,WAP-7,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12560,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12490,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12435,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12481,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12411,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12277,WAG-9,F303,Traction motor overheating,Chennai Central,SR,ED
+12302,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12272,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12354,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12303,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12307,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12336,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12428,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12247,WAG-9,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12380,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12247,WAG-9,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12307,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12439,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12458,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12550,WDM-3A,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12492,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12590,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12399,WAG-12,F303,Traction motor overheating,Chennai Central,SR,ED
+12513,WAG-12,F303,Traction motor overheating,Chennai Central,SR,ED
+12563,WDG-4,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12281,WDG-4,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12206,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12454,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12235,WAG-9,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12598,WDM-3A,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12371,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12340,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12478,WDM-3A,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12241,WAG-9,F808,Low oil pressure,Chennai Central,SR,ED
+12213,WAG-12,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12239,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12332,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12385,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12522,WAP-7,F303,Traction motor overheating,Chennai Central,SR,ED
+12343,WAG-9,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12438,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12298,WDM-3A,F505,Wheel slip detected,Chennai Central,SR,ED
+12376,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12236,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12497,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12425,WDG-4,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12263,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12242,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12566,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12412,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12251,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12255,WAG-12,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12458,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12219,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12370,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12526,WDM-3A,F202,Pantograph fault,Chennai Central,SR,ED
+12345,WAG-12,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12381,WAG-12,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12438,WAP-7,F303,Traction motor overheating,Chennai Central,SR,ED
+12516,WAP-7,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12429,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12448,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12411,WAG-12,F101,Emergency brake application,Chennai Central,SR,ED
+12509,WDG-4,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12542,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12554,WAP-5,F101,Emergency brake application,Howrah Jn,ER,HWH
+12489,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12416,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12290,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12506,WAP-5,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12439,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12413,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12468,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12514,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12489,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12397,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12347,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12382,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12447,WAG-12,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12263,WDG-4,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12269,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12209,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12324,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12253,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12595,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12214,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12425,WDG-4,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12371,WDG-4,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12483,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12311,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12582,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12543,WAG-12,F101,Emergency brake application,Chennai Central,SR,ED
+12576,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12206,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12499,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12437,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12296,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12531,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12508,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12456,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12314,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12402,WAP-7,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12403,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12371,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12402,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12592,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12520,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12407,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12519,WAG-12,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12205,WAG-9,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12586,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12518,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12285,WAG-12,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12513,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12239,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12461,WDG-4,F505,Wheel slip detected,Chennai Central,SR,ED
+12477,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12490,WDM-3A,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12325,WAG-9,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12467,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12464,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12541,WAG-9,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12574,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12577,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12541,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12546,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12500,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12524,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12225,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12202,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12408,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12357,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12359,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12435,WAG-12,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12470,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12283,WAG-9,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12576,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12572,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12422,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12358,WDM-3A,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12267,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12529,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12461,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12379,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12416,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12275,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12279,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12412,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12521,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12383,WDG-4,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12355,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12467,WDG-4,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12400,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12510,WAP-7,F808,Low oil pressure,Chennai Central,SR,ED
+12209,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12439,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12459,WAG-12,F303,Traction motor overheating,Chennai Central,SR,ED
+12345,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12440,WAP-5,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12496,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12565,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12502,WDM-3A,F101,Emergency brake application,Chennai Central,SR,ED
+12523,WAG-9,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12236,WAP-5,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12597,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12282,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12467,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12445,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12344,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12330,WAP-7,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12447,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12593,WDG-4,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12427,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12216,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12286,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12435,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12531,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12226,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12520,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12519,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12232,WDM-3A,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12263,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12396,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12312,WAP-7,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12233,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12443,WDG-4,F101,Emergency brake application,Chennai Central,SR,ED
+12472,WDM-3A,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12413,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12206,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12506,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12457,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12514,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12375,WAG-12,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12471,WAG-12,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12519,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12452,WAP-5,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12477,WAG-12,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12472,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12369,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12592,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12445,WAG-9,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12428,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12300,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12438,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12369,WAG-12,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12340,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12488,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12440,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12375,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12399,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12560,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12259,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12533,WDG-4,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12432,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12227,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12451,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12381,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12433,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12484,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12284,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12441,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12351,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12476,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12476,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12452,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12236,WAP-5,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12559,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12592,WDM-3A,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12409,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12503,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12551,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12275,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12411,WAG-12,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12253,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12251,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12508,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12509,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12338,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12577,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12526,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12593,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12489,WAG-12,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12435,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12509,WDG-4,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12263,WDG-4,F505,Wheel slip detected,Chennai Central,SR,ED
+12525,WAG-12,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12592,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12517,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12548,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12476,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12299,WDG-4,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12563,WDG-4,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12545,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12323,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12286,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12493,WAG-9,F808,Low oil pressure,Chennai Central,SR,ED
+12254,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12485,WDG-4,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12236,WAP-5,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12472,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12525,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12461,WDG-4,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12437,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12414,WAP-7,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12569,WDG-4,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12246,WAP-7,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12551,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12508,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12301,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12593,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12373,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12239,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12527,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12348,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12576,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12377,WDG-4,F202,Pantograph fault,Chennai Central,SR,ED
+12439,WAG-9,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12338,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12362,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12343,WAG-9,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12415,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12522,WAP-7,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12370,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12389,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12284,WAP-5,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12489,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12385,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12596,WAP-5,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12251,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12357,WAG-12,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12320,WAP-5,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12344,WAP-5,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12260,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12271,WAG-9,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12286,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12528,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12246,WAP-7,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12530,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12315,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12346,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12523,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12311,WDG-4,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12586,WDM-3A,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12378,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12439,WAG-9,F808,Low oil pressure,Howrah Jn,ER,HWH
+12271,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12244,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12465,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12541,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12445,WAG-9,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12268,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12201,WAG-12,F101,Emergency brake application,Chennai Central,SR,ED
+12302,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12355,WAG-9,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12562,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12473,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12247,WAG-9,F303,Traction motor overheating,Chennai Central,SR,ED
+12303,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12402,WAP-7,F101,Emergency brake application,Chennai Central,SR,ED
+12239,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12394,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12323,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12451,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12529,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12373,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12488,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12240,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12236,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12306,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12448,WDM-3A,F808,Low oil pressure,Howrah Jn,ER,HWH
+12218,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12437,WDG-4,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12512,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12503,WDG-4,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12553,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12275,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12515,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12465,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12217,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12470,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12480,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12204,WAP-7,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12552,WAP-7,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12304,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12592,WDM-3A,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12261,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12588,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12530,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12321,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12373,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12364,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12559,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12252,WAP-7,F202,Pantograph fault,Chennai Central,SR,ED
+12307,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12587,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12421,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12570,WAP-7,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12405,WAG-12,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12412,WDM-3A,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12211,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12352,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12558,WAP-7,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12368,WAP-5,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12594,WAP-7,F808,Low oil pressure,Chennai Central,SR,ED
+12456,WAP-7,F101,Emergency brake application,Chennai Central,SR,ED
+12597,WAG-12,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12443,WDG-4,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12586,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12481,WAG-9,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12524,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12277,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12418,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12501,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12595,WAG-9,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12334,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12530,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12221,WDG-4,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12354,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12370,WDM-3A,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12343,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12305,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12558,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12306,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12573,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12553,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12437,WDG-4,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12470,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12258,WAP-7,F808,Low oil pressure,Howrah Jn,ER,HWH
+12424,WDM-3A,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12311,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12240,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12508,WDM-3A,F101,Emergency brake application,Chennai Central,SR,ED
+12345,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12283,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12370,WDM-3A,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12515,WDG-4,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12315,WAG-12,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12311,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12548,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12328,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12549,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12308,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12400,WDM-3A,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12526,WDM-3A,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12398,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12440,WAP-5,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12316,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12535,WAG-9,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12217,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12331,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12245,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12563,WDG-4,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12218,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12216,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12402,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12308,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12277,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12338,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12588,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12308,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12596,WAP-5,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12277,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12374,WAP-5,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12491,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12252,WAP-7,F505,Wheel slip detected,Chennai Central,SR,ED
+12596,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12493,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12525,WAG-12,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12206,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12344,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12202,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12225,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12521,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12334,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12509,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12304,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12444,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12215,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12386,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12588,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12579,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12408,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12458,WAP-5,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12518,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12494,WAP-5,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12366,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12365,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12440,WAP-5,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12464,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12278,WAP-5,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12423,WAG-12,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12583,WAG-9,F303,Traction motor overheating,Chennai Central,SR,ED
+12388,WDM-3A,F606,Communication failure with MVB,Chennai Central,SR,ED
+12496,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12298,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12584,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12416,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12311,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12449,WDG-4,F303,Traction motor overheating,Chennai Central,SR,ED
+12258,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12553,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12349,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12465,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12558,WAP-7,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12242,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12543,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12329,WDG-4,F606,Communication failure with MVB,Chennai Central,SR,ED
+12506,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12253,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12401,WDG-4,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12477,WAG-12,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12384,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12549,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12598,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12413,WDG-4,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12249,WAG-12,F101,Emergency brake application,Howrah Jn,ER,HWH
+12239,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12371,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12285,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12597,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12346,WDM-3A,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12370,WDM-3A,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12204,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12366,WAP-7,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12405,WAG-12,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12451,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12518,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12269,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12355,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12242,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12319,WAG-9,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12452,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12512,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12395,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12433,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12258,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12410,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12231,WAG-12,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12494,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12405,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12346,WDM-3A,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12338,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12224,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12223,WAG-9,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12201,WAG-12,F202,Pantograph fault,Chennai Central,SR,ED
+12575,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12309,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12386,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12277,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12280,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12222,WAP-7,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12525,WAG-12,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12486,WAP-7,F101,Emergency brake application,Howrah Jn,ER,HWH
+12543,WAG-12,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12406,WDM-3A,F808,Low oil pressure,Chennai Central,SR,ED
+12502,WDM-3A,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12210,WAP-7,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12584,WAP-5,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12286,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12368,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12379,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12462,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12577,WAG-9,F101,Emergency brake application,Chennai Central,SR,ED
+12494,WAP-5,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12283,WAG-9,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12391,WAG-9,F808,Low oil pressure,Chennai Central,SR,ED
+12299,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12200,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12587,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12340,WDM-3A,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12391,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12535,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12359,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12555,WAG-12,F202,Pantograph fault,Howrah Jn,ER,HWH
+12365,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12219,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12548,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12220,WDM-3A,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12433,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12470,WAP-5,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12569,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12270,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12382,WDM-3A,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12262,WDM-3A,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12299,WDG-4,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12424,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12399,WAG-12,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12468,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12432,WAP-7,F202,Pantograph fault,Howrah Jn,ER,HWH
+12521,WDG-4,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12359,WDG-4,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12397,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12375,WAG-12,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12311,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12448,WDM-3A,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12206,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12269,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12335,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12348,WAP-7,F202,Pantograph fault,Howrah Jn,ER,HWH
+12539,WDG-4,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12259,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12320,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12300,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12254,WAP-5,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12472,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12276,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12523,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12500,WAP-5,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12497,WDG-4,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12209,WDG-4,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12315,WAG-12,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12417,WAG-12,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12501,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12586,WDM-3A,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12207,WAG-12,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12536,WAP-5,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12309,WAG-12,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12414,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12334,WDM-3A,F202,Pantograph fault,Howrah Jn,ER,HWH
+12521,WDG-4,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12259,WAG-9,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12551,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12479,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12332,WAP-5,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12455,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12551,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12538,WDM-3A,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12274,WDM-3A,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12545,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12401,WDG-4,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12255,WAG-12,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12516,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12355,WAG-9,F101,Emergency brake application,Howrah Jn,ER,HWH
+12460,WDM-3A,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12361,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12367,WAG-9,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12544,WDM-3A,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12459,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12214,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12495,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12418,WDM-3A,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12520,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12247,WAG-9,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12202,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12594,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12344,WAP-5,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12325,WAG-9,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12446,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12460,WDM-3A,F808,Low oil pressure,Howrah Jn,ER,HWH
+12429,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12253,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12382,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12240,WAP-7,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12228,WAP-7,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12241,WAG-9,F808,Low oil pressure,Chennai Central,SR,ED
+12506,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12272,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12499,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12572,WAP-5,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12586,WDM-3A,F808,Low oil pressure,Howrah Jn,ER,HWH
+12210,WAP-7,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12465,WAG-12,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12522,WAP-7,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12456,WAP-7,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12238,WDM-3A,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12587,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12312,WAP-7,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12408,WAP-7,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12350,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12257,WDG-4,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12531,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12518,WAP-5,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12477,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12298,WDM-3A,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12235,WAG-9,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12593,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12407,WDG-4,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12443,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12282,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12303,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12488,WAP-5,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12552,WAP-7,F808,Low oil pressure,Howrah Jn,ER,HWH
+12224,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12231,WAG-12,F606,Communication failure with MVB,Chennai Central,SR,ED
+12253,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12295,WAG-9,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12218,WAP-5,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12507,WAG-12,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12533,WDG-4,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12506,WAP-5,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12502,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12356,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12415,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12546,WAP-7,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12484,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12372,WAP-7,F303,Traction motor overheating,Nagpur Jn,CR,AQ
+12243,WAG-12,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12225,WAG-12,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12364,WDM-3A,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12254,WAP-5,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12564,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12202,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12428,WAP-5,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12575,WDG-4,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12342,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12371,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12348,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12444,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12523,WAG-9,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12384,WAP-7,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12305,WDG-4,F202,Pantograph fault,Howrah Jn,ER,HWH
+12344,WAP-5,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12309,WAG-12,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12570,WAP-7,F808,Low oil pressure,Chennai Central,SR,ED
+12200,WAP-5,F808,Low oil pressure,Howrah Jn,ER,HWH
+12208,WDM-3A,F505,Wheel slip detected,Chennai Central,SR,ED
+12329,WDG-4,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12463,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12372,WAP-7,F202,Pantograph fault,Howrah Jn,ER,HWH
+12500,WAP-5,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12253,WAG-9,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12240,WAP-7,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12379,WAG-9,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12318,WAP-7,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12498,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12570,WAP-7,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12459,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12248,WAP-5,F101,Emergency brake application,Chennai Central,SR,ED
+12247,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12333,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12402,WAP-7,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12306,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12527,WDG-4,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12361,WAG-9,F202,Pantograph fault,Chennai Central,SR,ED
+12322,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12241,WAG-9,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12350,WAP-5,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12342,WAP-7,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12593,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12379,WAG-9,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12541,WAG-9,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12275,WDG-4,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12290,WAP-5,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12599,WDG-4,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12519,WAG-12,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12380,WAP-5,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12592,WDM-3A,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12514,WDM-3A,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12248,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12556,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12480,WAP-7,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12289,WAG-9,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12268,WDM-3A,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12404,WAP-5,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12267,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12244,WDM-3A,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12322,WDM-3A,F808,Low oil pressure,Howrah Jn,ER,HWH
+12231,WAG-12,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12390,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12597,WAG-12,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12473,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12288,WAP-7,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12576,WAP-7,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12326,WAP-5,F202,Pantograph fault,Chennai Central,SR,ED
+12431,WDG-4,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12583,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12218,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12563,WDG-4,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12545,WDG-4,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12441,WAG-12,F505,Wheel slip detected,Chennai Central,SR,ED
+12391,WAG-9,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12420,WAP-7,F606,Communication failure with MVB,Chennai Central,SR,ED
+12386,WAP-5,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12275,WDG-4,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12436,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12288,WAP-7,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12487,WAG-9,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12503,WDG-4,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12502,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12354,WAP-7,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12556,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12224,WAP-5,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12324,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12416,WAP-5,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12305,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12539,WDG-4,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12330,WAP-7,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12280,WDM-3A,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12221,WDG-4,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12456,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12568,WDM-3A,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12322,WDM-3A,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12262,WDM-3A,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12323,WDG-4,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12310,WDM-3A,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12286,WDM-3A,F101,Emergency brake application,Howrah Jn,ER,HWH
+12369,WAG-12,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12244,WDM-3A,F303,Traction motor overheating,Chennai Central,SR,ED
+12292,WDM-3A,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12232,WDM-3A,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12311,WDG-4,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12424,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12493,WAG-9,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12514,WDM-3A,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12210,WAP-7,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12541,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12377,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12575,WDG-4,F808,Low oil pressure,Chennai Central,SR,ED
+12338,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12205,WAG-9,F505,Wheel slip detected,Chennai Central,SR,ED
+12333,WAG-12,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12445,WAG-9,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12492,WAP-7,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12219,WAG-12,F101,Emergency brake application,Chennai Central,SR,ED
+12320,WAP-5,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12379,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12254,WAP-5,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12587,WDG-4,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12262,WDM-3A,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12261,WAG-12,F404,Auxiliary converter trip,Howrah Jn,ER,HWH
+12349,WAG-9,F606,Communication failure with MVB,Chennai Central,SR,ED
+12301,WAG-9,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12372,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12441,WAG-12,F707,Earth fault in main circuit,Kanpur Anwarganj,NCR,CNB
+12484,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12561,WAG-12,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12520,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12578,WAP-5,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12311,WDG-4,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12337,WAG-9,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12462,WAP-7,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12428,WAP-5,F101,Emergency brake application,Howrah Jn,ER,HWH
+12235,WAG-9,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12264,WAP-7,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12453,WAG-12,F202,Pantograph fault,Howrah Jn,ER,HWH
+12358,WDM-3A,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12366,WAP-7,F303,Traction motor overheating,Kanpur Anwarganj,NCR,CNB
+12549,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12374,WAP-5,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12489,WAG-12,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12477,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12246,WAP-7,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12581,WDG-4,F707,Earth fault in main circuit,Kanpur Central,NCR,GZB
+12487,WAG-9,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12525,WAG-12,F606,Communication failure with MVB,Nagpur Jn,CR,AQ
+12423,WAG-12,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12455,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12482,WAP-5,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB
+12455,WDG-4,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12407,WDG-4,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12238,WDM-3A,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12474,WAP-7,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12470,WAP-5,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12383,WDG-4,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12538,WDM-3A,F404,Auxiliary converter trip,Itarsi Jn,WCR,ET
+12221,WDG-4,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12286,WDM-3A,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12219,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12582,WAP-7,F505,Wheel slip detected,Nagpur Jn,CR,AQ
+12420,WAP-7,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12282,WAP-7,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12213,WAG-12,F808,Low oil pressure,Howrah Jn,ER,HWH
+12589,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12282,WAP-7,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12380,WAP-5,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12591,WAG-12,F404,Auxiliary converter trip,Nagpur Jn,CR,AQ
+12406,WDM-3A,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12572,WAP-5,F505,Wheel slip detected,Chennai Central,SR,ED
+12429,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12421,WAG-9,F808,Low oil pressure,Kanpur Central,NCR,GZB
+12424,WDM-3A,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12583,WAG-9,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12236,WAP-5,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12323,WDG-4,F808,Low oil pressure,Howrah Jn,ER,HWH
+12320,WAP-5,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12409,WAG-9,F202,Pantograph fault,Itarsi Jn,WCR,ET
+12325,WAG-9,F202,Pantograph fault,Nagpur Jn,CR,AQ
+12575,WDG-4,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12273,WAG-12,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12392,WAP-5,F707,Earth fault in main circuit,Howrah Jn,ER,HWH
+12212,WAP-5,F303,Traction motor overheating,Kanpur Central,NCR,GZB
+12362,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12391,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12426,WAP-7,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12587,WDG-4,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12576,WAP-7,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12290,WAP-5,F808,Low oil pressure,Itarsi Jn,WCR,ET
+12447,WAG-12,F102,Emergency braking – penalty applied,Kanpur Anwarganj,NCR,CNB
+12393,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12420,WAP-7,F505,Wheel slip detected,Itarsi Jn,WCR,ET
+12272,WAP-5,F202,Pantograph fault,Howrah Jn,ER,HWH
+12415,WAG-9,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12518,WAP-5,F606,Communication failure with MVB,Chennai Central,SR,ED
+12396,WAP-7,F505,Wheel slip detected,Howrah Jn,ER,HWH
+12389,WDG-4,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12523,WAG-9,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12300,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12476,WAP-5,F808,Low oil pressure,Chennai Central,SR,ED
+12403,WAG-9,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12271,WAG-9,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12380,WAP-5,F102,Emergency braking – penalty applied,Itarsi Jn,WCR,ET
+12464,WAP-5,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12265,WAG-9,F202,Pantograph fault,Howrah Jn,ER,HWH
+12554,WAP-5,F808,Low oil pressure,Nagpur Jn,CR,AQ
+12520,WDM-3A,F101,Emergency brake application,Itarsi Jn,WCR,ET
+12539,WDG-4,F707,Earth fault in main circuit,Chennai Central,SR,ED
+12291,WAG-12,F101,Emergency brake application,Kanpur Anwarganj,NCR,CNB
+12582,WAP-7,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12236,WAP-5,F303,Traction motor overheating,Chennai Central,SR,ED
+12375,WAG-12,F202,Pantograph fault,Kanpur Anwarganj,NCR,CNB
+12339,WAG-12,F707,Earth fault in main circuit,Nagpur Jn,CR,AQ
+12291,WAG-12,F707,Earth fault in main circuit,Itarsi Jn,WCR,ET
+12207,WAG-12,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12405,WAG-12,F808,Low oil pressure,Chennai Central,SR,ED
+12476,WAP-5,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12330,WAP-7,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12514,WDM-3A,F505,Wheel slip detected,Kanpur Central,NCR,GZB
+12481,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12346,WDM-3A,F505,Wheel slip detected,Kanpur Anwarganj,NCR,CNB
+12217,WAG-9,F606,Communication failure with MVB,Itarsi Jn,WCR,ET
+12229,WAG-9,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12210,WAP-7,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12331,WAG-9,F102,Emergency braking – penalty applied,Nagpur Jn,CR,AQ
+12245,WDG-4,F101,Emergency brake application,Howrah Jn,ER,HWH
+12242,WAP-5,F606,Communication failure with MVB,Kanpur Anwarganj,NCR,CNB
+12353,WDG-4,F404,Auxiliary converter trip,Kanpur Anwarganj,NCR,CNB
+12593,WDG-4,F101,Emergency brake application,Nagpur Jn,CR,AQ
+12484,WDM-3A,F505,Wheel slip detected,Chennai Central,SR,ED
+12498,WAP-7,F303,Traction motor overheating,Itarsi Jn,WCR,ET
+12269,WDG-4,F606,Communication failure with MVB,Kanpur Central,NCR,GZB
+12314,WAP-5,F101,Emergency brake application,Kanpur Central,NCR,GZB
+12518,WAP-5,F303,Traction motor overheating,Howrah Jn,ER,HWH
+12337,WAG-9,F404,Auxiliary converter trip,Kanpur Central,NCR,GZB
+12381,WAG-12,F404,Auxiliary converter trip,Chennai Central,SR,ED
+12349,WAG-9,F102,Emergency braking – penalty applied,Howrah Jn,ER,HWH
+12390,WAP-7,F606,Communication failure with MVB,Howrah Jn,ER,HWH
+12461,WDG-4,F808,Low oil pressure,Kanpur Anwarganj,NCR,CNB
+12558,WAP-7,F202,Pantograph fault,Kanpur Central,NCR,GZB
+12350,WAP-5,F102,Emergency braking – penalty applied,Chennai Central,SR,ED
+12315,WAG-12,F102,Emergency braking – penalty applied,Kanpur Central,NCR,GZB

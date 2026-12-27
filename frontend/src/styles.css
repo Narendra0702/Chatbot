@@ -3,3 +3,39 @@
 @media(max-width:720px){.sidebar{width:190px;padding:20px 12px}.brand{margin-bottom:37px}.chat-area{padding:25px 4% 12px}.topbar{padding:0 4%;height:73px}.composer{padding-left:4%;padding-right:4%}.chat-intro h2{font-size:21px}.suggestions{gap:5px}.suggestions button{font-size:9px}.sidebar-foot{font-size:9px}}@media(max-width:520px){.shell{display:block}.sidebar{width:100%;height:auto;padding:12px 15px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 10px}.brand{margin:0}.nav-label,.nav-item,.sidebar-foot{display:none}.dataset-card{margin:0;padding:8px 10px;grid-column:1;grid-row:2}.dataset-heading{font-size:10px}.dataset-file{margin-top:5px;font-size:9px}.dataset-stats{display:none}.upload-button{grid-column:2;grid-row:1/3;margin:0;font-size:10px;padding:10px}.main{height:calc(100vh - 106px)}.topbar h1{font-size:16px}.clear-button span{display:none}.chat-area{padding-top:19px}.chat-intro{margin-bottom:25px}.record-grid{grid-template-columns:1fr}}
 /* In-composer file attachment controls */
 .composer{position:relative}.add-file-wrap{position:relative;flex-shrink:0}.add-file-button{width:32px!important;height:32px!important;padding:0;margin-right:7px;border-radius:8px!important;background:#eef1f7!important;color:#59657a!important;font-size:21px!important;line-height:1}.add-file-button:hover{background:#e4e8f1!important}.composer-inner button.send-button{background:#5d5dd0}.attach-menu{position:absolute;left:0;bottom:46px;width:250px;padding:7px;background:#fff;border:1px solid #dde2eb;border-radius:12px;box-shadow:0 12px 32px #1b294025;z-index:20}.attach-option{width:100%;min-height:58px;border:0;border-radius:8px;background:#fff;color:#29364a;display:flex;align-items:center;gap:10px;text-align:left;padding:9px 10px;font:12px 'DM Sans';cursor:pointer;position:relative}.attach-option:hover{background:#f4f6fa}.attach-option b,.attach-option small{display:block}.attach-option b{font-size:12px}.attach-option small{color:#8a95a6;margin-top:3px}.attach-icon{width:34px;height:34px;border-radius:8px;background:#edf0ff;color:#5d5dd0;display:grid;place-items:center;font-size:16px}.attach-option input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.attach-option.disabled{opacity:.55}.link-popover{max-width:800px;margin:8px auto 0;display:flex;align-items:center;gap:7px;background:#fff;border:1px solid #dde2eb;border-radius:10px;padding:7px;box-shadow:0 5px 18px #17254410}.link-popover input{flex:1;border:0;outline:0;font:12px 'DM Sans';padding:7px}.link-popover button{border:0;border-radius:7px;background:#5d5dd0;color:#fff;padding:8px 12px;font-size:11px;font-weight:700;cursor:pointer}.link-popover button:disabled{opacity:.45}.link-popover .link-close{width:28px;padding:7px;background:#eef1f6;color:#6b7585;font-size:16px}@media(max-width:520px){.attach-menu{left:-39px;width:230px}.link-popover{margin-left:4%;margin-right:4%}}
+/* Results grid: let result messages use the full chat width while text bubbles stay readable */
+.messages{max-width:800px}.message-body .bubble{max-width:100%}.user-message .message-body .bubble{max-width:620px}
+/* ---- multi-file manager, interpretation chips ---- */
+.files-card .dataset-stats{margin-top:10px;gap:24px}.scope-all{display:flex;align-items:center;gap:7px;margin-top:12px;font-size:11px;font-weight:600;color:#dbe3f1;cursor:pointer}.scope-all small{margin-left:auto;font-size:9px;color:#8f9db6;font-weight:400}
+.file-list{list-style:none;margin:8px 0 0;padding:0;max-height:300px;overflow:auto}.file-list>li{padding:7px 0;border-top:1px solid #2a3750}.file-row{display:flex;align-items:center;gap:6px}.file-row input,.sheet-list input,.scope-all input{accent-color:#7c83e8}
+.file-name{flex:1;min-width:0;display:flex;align-items:center;gap:4px;border:0;background:none;color:#e4e9f2;font:600 11px 'DM Sans',sans-serif;text-align:left;cursor:pointer;padding:0}.file-name .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.caret{color:#8f9db6;font-size:9px}
+.file-del{width:20px;height:20px;border:0;border-radius:5px;background:#26354f;color:#aab6cb;cursor:pointer;font-size:14px;line-height:1;padding:0}.file-del:hover{background:#7f2d3b;color:#fff}.file-meta{margin:3px 0 0 24px;font-size:9px;color:#8f9db6}
+.sheet-list{list-style:none;margin:5px 0 0 22px;padding:0}.sheet-list label{display:flex;align-items:center;gap:6px;font-size:10px;color:#c3cde0;padding:2px 0;cursor:pointer}.sheet-list .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}.sheet-list small{color:#8f9db6;font-size:9px}
+.detail{margin:6px 0 0;font-size:11px;color:#7a8599}.interp{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:7px 0 0;font-size:10px}.interp .lead{color:#8a95a6;font-weight:600;margin-right:2px}
+.ichip{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border:1px solid #dfe3f3;border-radius:999px;background:#f5f6ff;color:#3b4a73}.ichip b{font-weight:700;color:#5b5bd6}.ichip.term{background:#fff8eb;border-color:#f3e0b5;color:#7a5a12}.ichip.term b{color:#b7791f}.ichip i{font-style:normal;color:#8a95a6}
+.loco-pill{display:inline-block;padding:0 8px;border:1px solid;border-radius:999px;font-weight:700;line-height:16px}.ignored{color:#a2aab8;font-style:italic}.scope-note{margin-top:5px;font-size:10px;color:#8a6d1f}.upload-progress{max-width:800px;margin:0 auto 6px;font-size:11px;color:#5b5bd6}
+
+/* Shared locomotive class badge base (grid + aggregate table); colors are supplied by loco-class.ts. */
+.loco-badge { display: inline-block; max-width: 100%; padding: 1px 9px; border: 1px solid; border-radius: 999px; font-size: 11.5px; font-weight: 700; letter-spacing: .2px; line-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; box-sizing: border-box; }
+.loco-badge mark { background: #fde68a; color: inherit; border-radius: 2px; }
+/* Structured fleet summary inside chat bubble + alignment fixes */
+.user-message { flex-direction: row-reverse; }
+.bubble.bubble-rich { white-space: normal; padding: 14px 16px; }
+.composer-inner, .composer-foot { max-width: 800px; }
+.dataset-chip { max-width: 800px; margin: 0 auto 8px; display: flex; align-items: center; gap: 8px; padding: 6px 12px; background: #fff; border: 1px solid #e1e5ed; border-radius: 9px; font-size: 11.5px; color: #35435b; }
+.dataset-chip .chip-meta { color: #64748b; }
+.dataset-chip button { margin-left: auto; border: 0; background: transparent; color: #64748b; font-size: 16px; line-height: 1; cursor: pointer; }
+.fs-head { padding-bottom: 8px; margin-bottom: 10px; border-bottom: 1px solid #eef0f5; }
+.fs-head h4 { margin: 0; font: 700 14px Manrope, sans-serif; color: #1b2940; }
+.fs-sub { margin: 3px 0 0; font-size: 11.5px; color: #64748b; }
+.fs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.fs-item { padding: 9px 11px; border: 1px solid #edf0f6; border-radius: 9px; background: #fafbfd; }
+.fs-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fs-loco { font: 700 12.5px Manrope, sans-serif; color: #1b2940; }
+.fs-count { margin-left: auto; padding: 2px 9px; border-radius: 999px; background: #eef2ff; color: #4338ca; font: 700 11px 'DM Sans', sans-serif; font-variant-numeric: tabular-nums; }
+.fs-faults { margin-top: 5px; font-size: 11.5px; line-height: 1.45; color: #475569; }
+.fs-foot { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid #eef0f5; font-size: 11px; color: #64748b; }
+.ss-label { font-size: 11px; font-weight: 700; color: #64748b; margin-bottom: 7px; text-transform: uppercase; letter-spacing: .4px; }
+.ss-locos { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ss-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid #e3e7ef; border-radius: 8px; background: #fafbfd; font-size: 12px; color: #1b2940; }
+.ss-more { font-size: 11.5px; color: #64748b; padding: 4px 6px; }

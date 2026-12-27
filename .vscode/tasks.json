@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Install all dependencies", "type": "shell", "command": "npm install && npm run install:all", "problemMatcher": [] },
+    { "label": "Run app (backend :3000 + frontend :4200)", "type": "shell", "command": "npm run dev", "isBackground": true, "problemMatcher": [], "group": { "kind": "build", "isDefault": true } },
+    { "label": "Run tests", "type": "shell", "command": "npm test", "problemMatcher": [], "group": "test" },
+    { "label": "Create sample multi-file data", "type": "shell", "command": "npm run sample:faults --prefix backend", "problemMatcher": [] }
+  ]
+}

@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import uploadRoutes from './routes/upload.routes.js';
 import chatRoutes from './routes/chat.routes.js';
 import searchRoutes from './routes/search.routes.js';
+import resultsRoutes from './routes/results.routes.js';
+import googleRoutes from './routes/google.routes.js';
 import { config } from './config/llm.config.js';
 
 const app = express();
@@ -27,6 +29,8 @@ app.get('/api/status', (_req, res) => res.json(globalThis.datasetStore?.status()
 app.use('/api', uploadRoutes);
 app.use('/api', chatRoutes);
 app.use('/api', searchRoutes);
+app.use('/api', resultsRoutes);
+app.use('/api', googleRoutes);
 
 if (existsSync(frontendDist)) {
   app.use(express.static(frontendDist, { index: 'index.html', maxAge: isProduction ? '1d' : 0 }));

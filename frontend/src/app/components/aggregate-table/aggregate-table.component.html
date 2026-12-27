@@ -1,0 +1,125 @@
+<section class="ag">
+  <header class="ag-head">
+    <div class="ag-title">
+      <h3>{{ info.title }}@if (info.loco?.class) { <span class="loco-badge"
+          [style.background]="style(info.loco!.class)?.bg" [style.color]="style(info.loco!.class)?.fg"
+          [style.border-color]="style(info.loco!.class)?.border">{{ info.loco!.class }}</span> }</h3>
+      <p>{{ info.subtitle }}</p>
+    </div>
+    <div class="ag-actions">
+      <button type="button" class="btn" (click)="excel()">Export to Excel</button>
+      <button type="button" class="btn primary" (click)="googleOpen.set(true)">Export to Google Sheets</button>
+    </div>
+  </header>
+
+  @if (data(); as d) {
+  <div class="ag-frame">
+    <div class="ag-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th class="n">#</th>
+            @for (col of d.columns; track $index; let ci = $index) {
+            <th [class.num]="isNum(ci)"
+              [attr.aria-sort]="sortOf(ci) === 'asc' ? 'ascending' : sortOf(ci) === 'desc' ? 'descending' : 'none'">
+              <button type="button" (click)="toggleSort(ci)" [title]="'Sort by ' + col.label">{{ col.label }}@if
+                (sortOf(ci); as s) { <span class="arr">{{ s === 'asc' ? '▲' : '▼' }}</span> }</button>
+            </th>
+            }
+            <th class="go"></th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (r of d.rows; track r.rid; let i = $index) {
+          <tr [class.on]="openRow() === r.rid" (click)="open(r.rid)" tabindex="0" (keydown.enter)="open(r.rid)"
+            [attr.aria-label]="'Show the ' + r.count + ' Excel rows behind ' + r.v[0]">
+            <td class="n">{{ d.from + i }}</td>
+            @for (v of r.v; track $index; let ci = $index) {
+            <td [class.num]="isNum(ci)" [class.share]="d.columns[ci].label === 'Share %'"
+              [class.faults-col]="d.columns[ci].label === 'Faults'">
+              @if (isClassColumn(ci) && style(v)) { <span class="loco-badge" [style.background]="style(v)!.bg"
+                [style.color]="style(v)!.fg" [style.border-color]="style(v)!.border">{{ v }}</span> }
+              @else if (d.columns[ci].label === 'Faults') {
+                @let fp = faultPreview(v);
+                <div class="faults-wrap">
+                  <span class="faults-preview" [title]="'' + v">{{ fp.text }}</span>
+                  @if (fp.hasMore) {
+                    <button type="button" class="more-btn" (click)="openFaultModal(r, v, $event)">More ({{ fp.total }})</button>
+                  }
+                </div>
+              }
+              @else if (d.columns[ci].label === 'Share %') { <span class="bar"><i
+                  [style.width.%]="maxShare() ? (+v / maxShare()) * 100 : 0"></i></span>{{ v }}% }
+              @else if (isNum(ci)) { {{ v | number }} }
+              @else { {{ v }} }
+            </td>
+            }
+            <td class="go"><span>{{ r.count | number }} {{ r.count === 1 ? 'row' : 'rows' }} ›</span></td>
+          </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    @if (loading()) { <div class="ag-load">Loading…</div> }
+  </div>
+  <footer class="ag-foot">
+    <div>Showing <b>{{ d.from | number }}–{{ d.to | number }}</b> of <b>{{ d.total | number }}</b> {{ modeLabel() }}@if (info.totalGroups > d.total) { <span class="muted"> (top {{ d.total |
+        number }} of {{ info.totalGroups | number }})</span> }<span class="hint"> · click a row to see its Excel
+        rows</span></div>
+    <div class="pager">
+      <label>Rows <select [ngModel]="'' + pageSize()" (ngModelChange)="setSize($event)">@for (s of pageSizes; track s) {
+          <option [value]="s">{{ s }}</option> }
+        </select></label>
+      <button type="button" (click)="go(1)" [disabled]="d.page <= 1 || loading()" aria-label="First page">«</button>
+      <button type="button" (click)="go(d.page - 1)" [disabled]="d.page <= 1 || loading()"
+        aria-label="Previous page">‹</button>
+      <span>Page {{ d.page | number }} of {{ d.totalPages | number }}</span>
+      <button type="button" (click)="go(d.page + 1)" [disabled]="d.page >= d.totalPages || loading()"
+        aria-label="Next page">›</button>
+      <button type="button" (click)="go(d.totalPages)" [disabled]="d.page >= d.totalPages || loading()"
+        aria-label="Last page">»</button>
+    </div>
+  </footer>
+  } @else {
+  @if (error(); as e) { <div class="ag-error" role="alert">{{ e.message }}@if (!e.expired) { <button type="button"
+      class="btn" (click)="load()">Retry</button> }</div> }
+  @else { <div class="ag-skel">Loading table…</div> }
+  }
+
+  @if (drill(); as dr) {
+  <div class="ag-drill">
+    <div class="ag-drill-head"><span>Raw Excel rows for <b>{{ dr.label }}</b> · {{ dr.total | number }} {{ dr.total ===
+        1 ? 'record' : 'records' }}</span><button type="button" class="btn" (click)="closeDrill()">Close</button></div>
+    @for (id of [dr.id]; track id) { <app-results-grid [resultSetId]="id" [query]="dr.query"></app-results-grid> }
+  </div>
+  }
+
+  @if (googleOpen()) { <app-google-export-dialog [resultSetId]="info.id" [title]="info.title" [rows]="info.totalGroups"
+    [sort]="sort()?.c ?? null" [dir]="sort()?.dir ?? 'asc'" (closed)="googleOpen.set(false)"></app-google-export-dialog>
+  }
+
+  @if (faultModal(); as fm) {
+  <div class="fm-backdrop" (click)="closeFaultModal()">
+    <div class="fm-card" (click)="$event.stopPropagation()" role="dialog" aria-label="Complete fault list">
+      <header class="fm-head">
+        <div class="fm-title">
+          <h4>Loco {{ fm.loco }} @if (fm.locoClass && style(fm.locoClass)) { <span class="loco-badge" [style.background]="style(fm.locoClass)!.bg" [style.color]="style(fm.locoClass)!.fg" [style.border-color]="style(fm.locoClass)!.border">{{ fm.locoClass }}</span> }</h4>
+          <p>Total faults: <b>{{ fm.totalFaults | number }}</b> · {{ fm.items.length }} distinct fault{{ fm.items.length === 1 ? '' : 's' }}</p>
+        </div>
+        <button type="button" class="fm-x" (click)="closeFaultModal()" aria-label="Close">×</button>
+      </header>
+      <div class="fm-body">
+        <ol class="fm-list">
+          @for (item of fm.items; track $index) {
+          <li><span class="fm-name">{{ item.name }}</span>@if (item.count) { <span class="fm-cnt">{{ item.count }}×</span> }</li>
+          }
+        </ol>
+      </div>
+      <footer class="fm-foot">
+        <button type="button" class="btn" (click)="openRawFromModal()">View raw Excel rows</button>
+        <button type="button" class="btn primary" (click)="closeFaultModal()">Close</button>
+      </footer>
+    </div>
+  </div>
+  }
+</section>

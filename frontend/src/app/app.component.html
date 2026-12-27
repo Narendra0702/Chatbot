@@ -2,22 +2,94 @@
   <aside class="sidebar">
     <div class="brand"><div class="brand-mark">✦</div><div><strong>DataPilot</strong><small>EXCEL INTELLIGENCE</small></div></div>
     <div class="nav-label">WORKSPACE</div><div class="nav-item active"><span>▣</span> Data assistant</div>
-    <div class="dataset-card"><div class="dataset-heading"><span class="dot" [class.ready]="status().loaded"></span><span>{{status().loaded ? 'Dataset ready' : 'No dataset'}}</span></div><div class="dataset-file">{{status().filename || 'Add a file from the chat box'}}</div><div class="dataset-stats" *ngIf="status().loaded"><div><b>{{status().recordCount | number}}</b><small>records</small></div><div><b>{{status().worksheetCount}}</b><small>sheets</small></div></div></div>
+    <div class="dataset-card files-card">
+      <div class="dataset-heading"><span class="dot" [class.ready]="status().loaded"></span><span>{{status().loaded ? (status().fileCount === 1 ? '1 file loaded' : status().fileCount + ' files loaded') : 'No dataset'}}</span></div>
+      @if (!status().loaded) { <div class="dataset-file">Add one or more files from the chat box</div> }
+      @else {
+      <div class="dataset-stats"><div><b>{{status().recordCount | number}}</b><small>records</small></div><div><b>{{status().worksheetCount}}</b><small>sheets</small></div></div>
+      <label class="scope-all"><input type="checkbox" [checked]="allSelected()" [indeterminate]="!allSelected() && !noneSelected()" (change)="toggleAll()" aria-label="Search all files"> <span>All files</span><small>{{selectedSheets()}}/{{allSheetKeys().length}} sheets</small></label>
+      <ul class="file-list">
+        @for (f of files(); track f.id) {
+        <li>
+          <div class="file-row">
+            <input type="checkbox" [checked]="fileState(f) !== 'none'" [indeterminate]="fileState(f) === 'some'" (change)="toggleFile(f)" [attr.aria-label]="'Search ' + f.name">
+            <button type="button" class="file-name" (click)="toggleOpen(f.id)" [title]="f.name + ' · ' + fmtSize(f.size)" [attr.aria-expanded]="openFiles().has(f.id)"><span class="caret">{{openFiles().has(f.id) ? '▾' : '▸'}}</span><span class="nm">{{f.name}}</span></button>
+            <button type="button" class="file-del" (click)="removeFile(f)" [attr.aria-label]="'Remove ' + f.name" title="Remove this file">×</button>
+          </div>
+          <div class="file-meta">{{f.recordCount | number}} records · {{f.sheetCount}} sheet{{f.sheetCount === 1 ? '' : 's'}}</div>
+          @if (openFiles().has(f.id)) {
+          <ul class="sheet-list">
+            @for (s of f.sheets; track s.key) {
+            <li><label [title]="columnTip(s)"><input type="checkbox" [checked]="isOn(s.key)" (change)="toggleSheet(s.key)"> <span class="nm">{{s.name}}</span> <small>{{s.rowCount | number}}</small></label></li>
+            }
+          </ul>
+          }
+        </li>
+        }
+      </ul>
+      }
+    </div>
     <div class="sidebar-foot"><span>🔒</span> Your workbook stays in server memory</div>
   </aside>
   <main class="main">
     <header class="topbar"><div><div class="eyebrow">WORKSPACE / ASSISTANT</div><h1>Excel data assistant</h1></div><button class="clear-button" (click)="clearChat()">⌫ <span>Clear chat</span></button></header>
-    <section class="chat-area"><div class="chat-intro"><div class="sparkle">✦</div><h2>Ask your data anything.</h2><p>Search records, explore fields, and find answers grounded in your workbook.</p><div class="suggestions"><button *ngFor="let s of suggestions" (click)="ask(s)">{{s}} <span>↗</span></button></div></div>
-      <div class="messages"><article class="message" *ngFor="let m of messages(); trackBy:track" [class.user-message]="m.role==='user'"><div class="avatar" [class.user-avatar]="m.role==='user'">{{m.role==='user'?'You':'✦'}}</div><div class="message-body"><div class="sender">{{m.role==='user'?'You':'DataPilot'}} <span *ngIf="m.total!==undefined" class="result-count">{{m.total | number}} {{m.total===1?'match':'matches'}}</span></div><div class="bubble">{{m.content}}</div><div class="record-grid" *ngIf="m.records?.length"><div class="record-card" *ngFor="let record of m.records"><div class="record-title">Record {{record['_source']?.row || ''}} <span>{{record['_source']?.worksheet}}</span></div><dl><ng-container *ngFor="let key of keys(record)"><dt>{{key}}</dt><dd>{{record[key] === '' ? '—' : record[key]}}</dd></ng-container></dl><div class="source">Source: {{record['_source']?.worksheet}}, row {{record['_source']?.row}}</div></div></div></div></article><div class="typing" *ngIf="busy()"><span></span><span></span><span></span><small>Searching workbook…</small></div></div>
+    <section class="chat-area" #chatArea><div class="chat-intro"><div class="sparkle">✦</div><h2>Ask your data anything.</h2><p>Search records, explore fields, and find answers grounded in your workbook.</p><div class="suggestions"><button *ngFor="let s of suggestions" (click)="ask(s)">{{s}} <span>↗</span></button></div></div>
+      <div class="messages"><article class="message" *ngFor="let m of messages(); trackBy:track" [class.user-message]="m.role==='user'"><div class="avatar" [class.user-avatar]="m.role==='user'">{{m.role==='user'?'You':'✦'}}</div><div class="message-body"><div class="sender">{{m.role==='user'?'You':'DataPilot'}} <span *ngIf="m.total!==undefined && !m.aggregate" class="result-count">{{m.total | number}} {{m.total===1?'match':'matches'}}</span><span *ngIf="m.aggregate" class="result-count">{{m.aggregate.totalRecords | number}} fault records</span></div>
+        <div class="bubble bubble-rich" *ngIf="fleetSummary(m) as fs; else searchOrPlain">
+          <div class="fs-head">
+            <h4>{{ fs.heading }}</h4>
+            <p class="fs-sub">{{ fs.subheading }}</p>
+          </div>
+          <ul class="fs-list">
+            <li *ngFor="let item of fs.items" class="fs-item">
+              <div class="fs-row">
+                <span class="fs-loco">Loco {{ item.loco }}</span>
+                <span *ngIf="item.locoClass && style(item.locoClass) as st" class="loco-badge" [style.background]="st.bg" [style.color]="st.fg" [style.border-color]="st.border">{{ item.locoClass }}</span>
+                <span class="fs-count">{{ item.total }} faults</span>
+              </div>
+              <div *ngIf="item.faults" class="fs-faults">{{ item.faults }}</div>
+            </li>
+          </ul>
+          <p *ngIf="fs.footer" class="fs-foot">{{ fs.footer }}</p>
+        </div>
+        <ng-template #searchOrPlain>
+          <div class="bubble bubble-rich" *ngIf="searchSummary(m) as ss; else plainBubble">
+            <div class="fs-head">
+              <h4>{{ ss.heading }}</h4>
+              <p class="fs-sub">{{ ss.subheading }}</p>
+            </div>
+            <div class="ss-label">Affected locomotives</div>
+            <div class="ss-locos">
+              <span *ngFor="let l of ss.locos" class="ss-chip">
+                <b>{{ l.id }}</b>
+                <span *ngIf="l.locoClass && style(l.locoClass) as st" class="loco-badge" [style.background]="st.bg" [style.color]="st.fg" [style.border-color]="st.border">{{ l.locoClass }}</span>
+              </span>
+              <span *ngIf="ss.more" class="ss-more">{{ ss.more }}</span>
+            </div>
+          </div>
+        </ng-template>
+        <ng-template #plainBubble><div class="bubble">{{m.content}}</div></ng-template>
+        <div class="detail" *ngIf="m.detail">{{m.detail}}</div>
+        <div class="interp" *ngIf="m.interpreted && (m.interpreted.filters.length || m.interpreted.terms.length)" aria-label="How your question was understood">
+          <span class="lead">Understood as</span>
+          <span class="ichip" *ngFor="let f of m.interpreted.filters"><b>{{f.label}}</b>
+            <ng-container *ngIf="f.role==='class' && style(f.value) as st; else plainVal"><span class="loco-pill" [style.background]="st.bg" [style.color]="st.fg" [style.border-color]="st.border">{{f.value}}</span></ng-container><ng-template #plainVal>{{f.value}}</ng-template><i *ngIf="f.fromContext"> (this locomotive)</i></span>
+          <span class="ichip term" *ngFor="let t of m.interpreted.terms" [title]="t.semantic ? 'Also matches: ' + t.semantic.join(', ') : ''"><b>text</b> “{{t.text}}”<i *ngIf="t.semantic"> + related wordings</i></span>
+          <span class="ignored" *ngIf="m.interpreted.ignored.length" [title]="m.interpreted.ignored.join(', ')">ignored filler: {{m.interpreted.ignored.join(' ')}}</span>
+        </div>
+        <div class="scope-note" *ngIf="m.scopeNote">{{m.scopeNote}}</div>
+        <app-aggregate-table *ngIf="m.aggregate && m.aggregate.id" [info]="m.aggregate"></app-aggregate-table>
+        <app-results-grid *ngIf="m.resultSetId" [resultSetId]="m.resultSetId" [query]="m.query || ''"></app-results-grid></div></article><div class="typing" *ngIf="busy()"><span></span><span></span><span></span><small>Searching your files…</small></div></div>
       <div class="error-banner" *ngIf="error()">{{error()}}</div>
     </section>
     <form class="composer" (ngSubmit)="ask()">
       <div class="dataset-chip" *ngIf="status().loaded">
         <span class="chip-icon">▣</span>
-        <span class="chip-name">{{status().filename}}</span>
-        <span class="chip-meta">{{status().recordCount | number}} records</span>
-        <button type="button" (click)="removeDataset()" aria-label="Remove dataset">×</button>
+        <span class="chip-name">{{status().fileCount === 1 ? status().filename : status().fileCount + ' files'}}</span>
+        <span class="chip-meta">{{status().recordCount | number}} records@if (!allSelected()) { · searching {{selectedSheets()}} of {{allSheetKeys().length}} sheets }</span>
+        <button type="button" (click)="removeDataset()" aria-label="Remove all files" title="Remove all files">×</button>
       </div>
+      <div class="upload-progress" *ngIf="progress() as p">Uploading {{p.done + 1}} of {{p.total}}: {{p.name}}…</div>
       <div class="composer-inner">
         <div class="add-file-wrap">
           <button type="button" class="add-file-button" (click)="toggleAttachMenu($event)" [disabled]="uploading()" [attr.aria-expanded]="attachMenu()" aria-label="Add data file">＋</button>
@@ -29,8 +101,8 @@
               <span class="attach-icon upload-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M6 2.5h8l4 4V21.5H6z"/><path d="M14 2.5v5h5M9 12h6M9 16h6M9 20h3"/></svg>
               </span>
-              <span class="attach-text"><strong>Upload Excel or CSV</strong><small>Supports .xlsx, .xls, .csv</small></span>
-              <input type="file" accept=".xlsx,.xls,.csv,text/csv" (change)="onFile($event)" [disabled]="uploading()">
+              <span class="attach-text"><strong>Upload Excel or CSV files</strong><small>Select several; each is added to your data</small></span>
+              <input type="file" multiple accept=".xlsx,.xls,.csv,text/csv" (change)="onFiles($event)" [disabled]="uploading()">
             </label>
           </div>
         </div>

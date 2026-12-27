@@ -1,0 +1,27 @@
+<div class="gx-back" (click)="close()">
+  <div class="gx-card" (click)="$event.stopPropagation()" role="dialog" aria-label="Export to Google Sheets">
+    <h4>Export to Google Sheets</h4>
+    @if (google(); as g) {
+      @if (!g.configured) {
+        <p class="note">Google Sheets export is not set up on this server yet (see README). Use “Export to Excel” instead; it works without it.</p>
+        <div class="row"><button type="button" class="btn" (click)="close()">Close</button></div>
+      } @else if (state() === 'done') {
+        @if (result(); as r) {
+          <p class="ok"><b>Exported {{ r.totalRows | number }} rows</b>{{ r.verified ? ' — Google confirmed every row was written.' : '.' }}</p>
+          <div class="row"><button type="button" class="btn" (click)="close()">Done</button><a class="btn primary" [href]="r.url" target="_blank" rel="noopener noreferrer">Open spreadsheet</a></div>
+        }
+      } @else if (!g.connected) {
+        <p class="note">Connect your Google account to create a new spreadsheet in your Google Drive. DataPilot can only access files it creates.</p>
+        @if (error()) { <p class="err">{{ error() }}</p> }
+        <div class="row"><button type="button" class="btn" (click)="close()">Cancel</button><button type="button" class="btn primary" (click)="connect()" [disabled]="state() === 'connecting'">{{ state() === 'connecting' ? 'Waiting for Google…' : 'Connect Google account' }}</button></div>
+      } @else {
+        <p class="note">{{ rows | number }} aggregated rows will be exported{{ sort !== null ? ' in your current sort order' : ', most frequent first' }}.</p>
+        <label class="ttl">Spreadsheet name <input type="text" [(ngModel)]="name" maxlength="150" [placeholder]="'DataPilot – ' + title" [disabled]="state() === 'exporting'" /></label>
+        <p class="who">Signed in as <b>{{ g.email || 'your Google account' }}</b> · <button type="button" class="lnk" (click)="disconnect()" [disabled]="state() === 'exporting'">Disconnect</button></p>
+        @if (error()) { <p class="err">{{ error() }}</p> }
+        @if (state() === 'exporting') { <p class="note">Creating the spreadsheet…</p> }
+        <div class="row"><button type="button" class="btn" (click)="close()" [disabled]="state() === 'exporting'">Cancel</button><button type="button" class="btn primary" (click)="run()" [disabled]="state() === 'exporting'">{{ state() === 'error' ? 'Try again' : 'Create spreadsheet' }}</button></div>
+      }
+    } @else { <p class="note">Checking Google connection…</p> }
+  </div>
+</div>

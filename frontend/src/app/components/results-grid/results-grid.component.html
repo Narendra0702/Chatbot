@@ -1,0 +1,285 @@
+@if (data(); as d) {
+<section class="rg" (keydown)="onKey($event)">
+  <header class="rg-head">
+    <div class="rg-title">
+      <h3>DataPilot — {{ d.total | number }} {{ d.total === 1 ? 'match' : 'matches' }}</h3>
+      <p class="rg-query" [title]="d.query">Search: <q>{{ d.query }}</q></p>
+    </div>
+    <div class="rg-actions">
+      <button type="button" class="btn" (click)="openExport('excel'); $event.stopPropagation()"><svg viewBox="0 0 20 20"
+          aria-hidden="true">
+          <path d="M10 3v9m0 0-3.5-3.5M10 12l3.5-3.5M4 15h12" />
+        </svg>Export to Excel</button>
+      <button type="button" class="btn primary" (click)="openExport('google'); $event.stopPropagation()"><svg
+          viewBox="0 0 20 20" aria-hidden="true">
+          <rect x="4" y="3" width="12" height="14" rx="1.5" />
+          <path d="M4 8h12M4 12h12M9 8v9" />
+        </svg>Export to Google Sheets</button>
+    </div>
+  </header>
+
+  <dl class="rg-stats">
+    <div>
+      <dt>Worksheet</dt>
+      <dd [title]="d.sheet.name">{{ d.sheet.name }}@if (d.sheet.files?.length) { <small>{{ d.sheet.files!.length === 1 ?
+          d.sheet.files![0] : d.sheet.files!.length + ' files' }}</small> } @else if (d.sheets.length > 1) { <small>1 of
+          {{ d.sheets.length }} with matches</small> }</dd>
+    </div>
+    <div>
+      <dt>Total records</dt>
+      <dd>{{ d.total | number }}@if (d.sheets.length > 1) { <small>{{ d.sheet.matchCount | number }} on this
+          worksheet</small> }</dd>
+    </div>
+    <div>
+      <dt>Columns</dt>
+      <dd>{{ d.sheet.columns.length }}@if (d.sheet.headerRow) { <small>header on row {{ d.sheet.headerRow }}</small> }
+      </dd>
+    </div>
+    <div>
+      <dt>Displaying</dt>
+      <dd>{{ d.from | number }}–{{ d.to | number }} of {{ d.filteredTotal | number }}@if (d.filteredTotal !==
+        d.sheet.matchCount) { <small>filtered from {{ d.sheet.matchCount | number }}</small> }</dd>
+    </div>
+  </dl>
+
+  @if (d.sheets.length > 1) {
+  <nav class="rg-tabs" aria-label="Worksheets with matches">
+    @for (s of d.sheets; track s.key) {
+    <button type="button" [class.on]="s.key === d.sheet.key" (click)="switchSheet(s.key)"
+      [title]="s.files?.join(', ') || s.name">{{ s.name }} @if (s.files && s.files.length) { <em>{{ s.files.length === 1
+        ? s.files[0] : s.files.length + ' files' }}</em> } <span>{{ s.count | number }}</span></button>
+    }
+  </nav>
+  }
+
+  <div class="rg-tools">
+    <label class="rg-search"><svg viewBox="0 0 20 20" aria-hidden="true">
+        <circle cx="9" cy="9" r="5.5" />
+        <path d="m13.5 13.5 3.5 3.5" />
+      </svg>
+      <input type="search" [ngModel]="rqText" (ngModelChange)="onSearch($event)"
+        placeholder="Search within these results" aria-label="Search within results" />
+      @if (rqText) { <button type="button" class="x" (click)="clearSearch()" aria-label="Clear search">×</button> }
+    </label>
+    <button type="button" class="btn ghost" [class.on]="wrap()" (click)="toggleWrap()" [attr.aria-pressed]="wrap()">Wrap
+      text</button>
+    @if (hasView()) { <button type="button" class="btn ghost" (click)="clearAllFilters()">Reset filters and
+      sort</button> }
+    <div class="rg-chips">
+      @for (f of activeFilterChips(); track f.i) {
+      <span class="chip"><b>{{ f.label }}</b> {{ f.op }} @if (!f.noValue) { <i>“{{ f.value }}”</i> }<button
+          type="button" (click)="clearFilter(filters()[f.i].c)"
+          [attr.aria-label]="'Remove filter on ' + f.label">×</button></span>
+      }
+    </div>
+    @if (picked().size) {
+    <div class="rg-sel"><b>{{ picked().size | number }} selected</b>
+      <button type="button" class="btn small" (click)="copySelectedRows(true)">Copy with headers</button>
+      <button type="button" class="btn small" (click)="copySelectedRows(false)">Copy rows</button>
+      <button type="button" class="btn small ghost" (click)="clearPicked()">Clear</button>
+    </div>
+    }
+  </div>
+
+  <div class="rg-bar" [class.empty]="!selectedCell()">
+    <span class="rg-ref">{{ selectedCell() ? selectedCell()!.col.label + ' · row ' + selectedCell()!.row.r : 'Cell'
+      }}</span>
+    <div class="rg-val">{{ selectedCell() ? (selectedCell()!.value || '(blank)') : 'Select a cell to see its full value.
+      Ctrl/⌘+C copies the cell, or the selected rows.' }}</div>
+    @if (selectedCell()) { <button type="button" class="btn small" (click)="copyCell()">Copy cell</button> }
+  </div>
+
+  <div class="rg-frame">
+    <div class="rg-vp" #vp tabindex="0" (scroll)="onScroll($event)" role="grid"
+      [attr.aria-rowcount]="d.filteredTotal + 1" [attr.aria-colcount]="d.sheet.columns.length"
+      [attr.aria-busy]="loading()">
+      <div class="rg-sheet" [style.width.px]="totalWidth()">
+        <div class="rg-hdr" [style.height.px]="headH" role="row">
+          <div class="rg-c sel hdr" [style.width.px]="selW">
+            <input type="checkbox" [checked]="allOnPage()" [indeterminate]="!allOnPage() && someOnPage()"
+              (change)="pickPage()" aria-label="Select all rows on this page" />
+            <button type="button" class="rowno" title="Reset to search order" (click)="resetSort()">#</button>
+          </div>
+          @for (col of d.sheet.columns; track col.index) {
+          <div class="rg-c hdr" role="columnheader" [style.width.px]="w(col.index)" [class.blank]="col.blank"
+            [class.meta]="col.meta"
+            [attr.aria-sort]="sortState(col.index) === 'asc' ? 'ascending' : sortState(col.index) === 'desc' ? 'descending' : 'none'">
+            <button type="button" class="lbl" (click)="toggleSort(col.index)"
+              [title]="col.label + ' (column ' + col.letter + ') — click to sort'">
+              <span>{{ col.label }}</span>
+              @if (sortState(col.index); as ss) { <svg class="arr" viewBox="0 0 12 12" aria-hidden="true">
+                <path [attr.d]="ss === 'asc' ? 'M6 2v8M2.5 5.5 6 2l3.5 3.5' : 'M6 10V2M2.5 6.5 6 10l3.5-3.5'" />
+              </svg> }
+            </button>
+            <button type="button" class="flt" [class.on]="hasFilter(col.index)" (click)="openFilter(col.index, $event)"
+              [attr.aria-label]="'Filter ' + col.label" title="Filter this column"><svg viewBox="0 0 12 12"
+                aria-hidden="true">
+                <path d="M1.5 2.5h9L7 6.5V10L5 9V6.5z" />
+              </svg></button>
+            <span class="rs" (pointerdown)="startResize($event, col.index)" (click)="$event.stopPropagation()"
+              role="separator" aria-label="Resize column"></span>
+          </div>
+          }
+        </div>
+
+        <div class="rg-body" [style.height.px]="bodyHeight()">
+          @for (v of visible(); track v.row.id) {
+          <div class="rg-r" role="row" [class.alt]="v.alt" [class.picked]="v.selected" [style.top.px]="v.top"
+            [style.height.px]="rowH()">
+            <div class="rg-c sel" [style.width.px]="selW">
+              <input type="checkbox" [checked]="v.selected" (click)="pickRow(v, $event)"
+                [attr.aria-label]="'Select row ' + v.row.r" />
+              <span class="rowno" [title]="'Worksheet row ' + v.row.r">{{ v.row.r }}</span>
+              <button type="button" class="cp" (click)="copyRow(v.row)" title="Copy row" aria-label="Copy row"><svg
+                  viewBox="0 0 16 16" aria-hidden="true">
+                  <rect x="5" y="5" width="8" height="8" rx="1.5" />
+                  <path d="M3 10.5V4a1 1 0 0 1 1-1h6.5" />
+                </svg></button>
+            </div>
+            @for (cv of v.cells; track $index; let ci = $index) {
+            <div class="rg-c" role="gridcell" [style.width.px]="w(ci)" [class.num]="cv.num"
+              [class.on]="cell()?.id === v.row.id && cell()?.c === ci" [class.wrap]="wrap()" [title]="cv.text"
+              (click)="selectCell(v, ci)">
+              @if (cv.badge) {
+              <span class="txt"><span class="loco-badge" [style.background]="cv.badge.bg" [style.color]="cv.badge.fg"
+                  [style.border-color]="cv.badge.border">{{ cv.text }}</span></span>
+              } @else {
+              <span class="txt">@if (cv.segs) { @for (sg of cv.segs; track $index) { @if (sg.hit) { <mark>{{ sg.t
+                  }}</mark> } @else { {{ sg.t }} } } } @else { {{ cv.text }} }</span>
+              }
+            </div>
+            }
+          </div>
+          }
+        </div>
+      </div>
+
+      @if (!loading() && !error() && d.filteredTotal === 0) {
+      <div class="rg-state"><b>No records match these filters</b>
+        <p>The search found {{ d.sheet.matchCount | number }} on this worksheet; your column filters or in-results
+          search exclude all of them.</p><button type="button" class="btn" (click)="clearAllFilters()">Clear
+          filters</button>
+      </div>
+      }
+    </div>
+    @if (loading()) { <div class="rg-load" aria-live="polite"><i></i><span>Loading records…</span></div> }
+  </div>
+
+  @if (error(); as e) {
+  <div class="rg-error" role="alert"><span>{{ e.message }}</span>@if (!e.expired) { <button type="button"
+      class="btn small" (click)="load()">Retry</button> }</div>
+  }
+
+  <footer class="rg-foot">
+    <div class="rg-range">@if (d.filteredTotal) { Showing <b>{{ d.from | number }}–{{ d.to | number }}</b> of <b>{{
+        d.filteredTotal | number }}</b> records } @else { Showing 0 records }
+      @if (d.filteredTotal !== d.sheet.matchCount) { <span class="muted">(filtered from {{ d.sheet.matchCount | number
+        }})</span> }</div>
+    <div class="rg-pager">
+      <label>Rows per page
+        <select [ngModel]="'' + d.pageSize" (ngModelChange)="setPageSize($event)" aria-label="Rows per page">
+          @for (s of pageSizes; track s) { <option [value]="s">{{ s === 'all' ? 'All' : s }}</option> }
+        </select></label>
+      <button type="button" class="pg" (click)="go(1)" [disabled]="d.page <= 1 || loading()"
+        aria-label="First page">«</button>
+      <button type="button" class="pg" (click)="go(d.page - 1)" [disabled]="d.page <= 1 || loading()"
+        aria-label="Previous page">‹</button>
+      <span class="pgno">Page <input type="number" min="1" [max]="d.totalPages" [value]="d.page"
+          (change)="onPageInput($event)" aria-label="Page number" /> of {{ d.totalPages | number }}</span>
+      <button type="button" class="pg" (click)="go(d.page + 1)" [disabled]="d.page >= d.totalPages || loading()"
+        aria-label="Next page">›</button>
+      <button type="button" class="pg" (click)="go(d.totalPages)" [disabled]="d.page >= d.totalPages || loading()"
+        aria-label="Last page">»</button>
+    </div>
+  </footer>
+
+  @if (toast()) { <div class="rg-toast" role="status">{{ toast() }}</div> }
+
+  @if (pop(); as p) {
+  <div class="rg-pop" [style.left.px]="p.x" [style.top.px]="p.y" (click)="$event.stopPropagation()" role="dialog"
+    aria-label="Column filter">
+    <b>{{ columns()[p.c].label }}</b>
+    <select [ngModel]="p.op" (ngModelChange)="patchPop({ op: $event })" aria-label="Filter condition">
+      @for (o of ops; track o.v) { <option [value]="o.v">{{ o.label }}</option> }
+    </select>
+    @if (needsValue(p.op)) { <input type="text" [ngModel]="p.value" (ngModelChange)="patchPop({ value: $event })"
+      (keydown.enter)="applyFilter()" placeholder="Value" aria-label="Filter value" autofocus /> }
+    <div class="row"><button type="button" class="btn small" (click)="clearFilter(p.c)">Clear</button><button
+        type="button" class="btn small primary" (click)="applyFilter()">Apply</button></div>
+  </div>
+  }
+
+  @if (exportMenu(); as kind) {
+  <div class="rg-modal" (click)="closeExport()">
+    <div class="card" (click)="$event.stopPropagation()" role="dialog"
+      [attr.aria-label]="kind === 'excel' ? 'Export to Excel' : 'Export to Google Sheets'">
+      <h4>{{ kind === 'excel' ? 'Export to Excel' : 'Export to Google Sheets' }}</h4>
+
+      @if (gState() !== 'done') {
+      <fieldset [disabled]="gState() === 'exporting'">
+        <label class="opt"><input type="radio" name="scope" [checked]="exportScope() === 'all'"
+            (change)="exportScope.set('all')" /><span><b>All matching records</b><small>{{ d.total | number }} rows{{
+              d.sheets.length > 1 ? ' across ' + d.sheets.length + ' worksheets, each with its own headers' : ''
+              }}</small></span></label>
+        <label class="opt"><input type="radio" name="scope" [checked]="exportScope() === 'view'"
+            (change)="exportScope.set('view')" /><span><b>Current view</b><small>{{ viewCount() | number }} rows from
+              “{{ d.sheet.name }}” with the filters and sort shown</small></span></label>
+      </fieldset>
+      }
+
+      @if (kind === 'excel') {
+      <div class="row"><button type="button" class="btn" (click)="closeExport()">Cancel</button><button type="button"
+          class="btn primary" (click)="downloadExcel(exportScope())">Download .xlsx</button></div>
+      } @else {
+      @if (google(); as g) {
+      @if (!g.configured) {
+      <p class="note">Google Sheets export is not set up on this server yet. Ask the administrator to add the Google
+        OAuth credentials (see README). Excel export and all searching work without it.</p>
+      <div class="row"><button type="button" class="btn" (click)="closeExport()">Close</button></div>
+      } @else if (gState() === 'done') {
+      @if (gResult(); as r) {
+      <p class="ok"><b>Exported {{ r.totalRows | number }} rows</b> to {{ r.sheets.length }} worksheet{{ r.sheets.length
+        === 1 ? '' : 's' }}{{ r.verified ? ' — Google confirmed every row was written.' : '.' }}</p>
+      <ul class="sum">@for (s of r.sheets; track s.title) { <li>{{ s.title }} — {{ s.rows | number }} rows × {{
+          s.columns }} columns</li> }</ul>
+      @for (w of r.warnings; track w) { <p class="note">{{ w }}</p> }
+      <div class="row"><button type="button" class="btn" (click)="closeExport()">Done</button><a class="btn primary"
+          [href]="r.url" target="_blank" rel="noopener noreferrer">Open spreadsheet</a></div>
+      }
+      } @else if (!g.connected) {
+      <p class="note">Connect your Google account to create a new spreadsheet in your Google Drive. DataPilot can only
+        access files it creates, and your search results stay available here without signing in.</p>
+      @if (gError(); as ge) { <p class="err">{{ ge.message }}</p> }
+      <div class="row"><button type="button" class="btn" (click)="closeExport()">Cancel</button><button type="button"
+          class="btn primary" (click)="connectGoogle()" [disabled]="gState() === 'connecting'">{{ gState() ===
+          'connecting' ? 'Waiting for Google…' : 'Connect Google account' }}</button></div>
+      } @else {
+      <label class="ttl">Spreadsheet name <input type="text" [(ngModel)]="exportTitle" maxlength="150"
+          [placeholder]="'DataPilot – ' + d.query" [disabled]="gState() === 'exporting'" /></label>
+      <p class="who">Signed in as <b>{{ g.email || 'your Google account' }}</b> · <button type="button" class="lnk"
+          (click)="disconnectGoogle()" [disabled]="gState() === 'exporting'">Disconnect</button></p>
+      @if (gError(); as ge) { <p class="err">{{ ge.message }}@if (ge.partialUrl) { <a [href]="ge.partialUrl"
+          target="_blank" rel="noopener noreferrer"> Open the partial spreadsheet</a> }</p> }
+      @if (gState() === 'exporting') { <p class="note busy">Creating the spreadsheet and writing rows… large exports can
+        take a minute.</p> }
+      <div class="row"><button type="button" class="btn" (click)="closeExport()"
+          [disabled]="gState() === 'exporting'">Cancel</button><button type="button" class="btn primary"
+          (click)="runGoogleExport()" [disabled]="gState() === 'exporting'">{{ gState() === 'error' ? 'Try again' :
+          'Create spreadsheet' }}</button></div>
+      }
+      } @else { <p class="note busy">Checking Google connection…</p> }
+      }
+    </div>
+  </div>
+  }
+</section>
+} @else if (error()) {
+<section class="rg rg-solo">
+  <div class="rg-error" role="alert"><span>{{ error()!.message }}</span>@if (!error()!.expired) { <button type="button"
+      class="btn small" (click)="load()">Retry</button> }</div>
+</section>
+} @else {
+<section class="rg rg-solo" aria-busy="true">
+  <div class="rg-skel"><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+}
